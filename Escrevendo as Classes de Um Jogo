@@ -1,0 +1,37 @@
+class Heroi {
+    String nome;
+    int idade;
+    String tipo;
+
+    public Heroi(String nome, int idade, String tipo) {
+        this.nome = nome;
+        this.idade = idade;
+        this.tipo = tipo;
+    }
+
+    public void atacar() {
+        String ataque;
+        switch (tipo) {
+            case "mago":
+                ataque = "usou magia";
+                break;
+            case "guerreiro":
+                ataque = "usou espada";
+                break;
+            case "monge":
+                ataque = "usou artes marciais";
+                break;
+            case "ninja":
+                ataque = "usou shuriken";
+                break;
+            default:
+                ataque = "usou um ataque especial";
+        }
+        System.out.println("O " + tipo + " atacou usando " + ataque);
+    }
+
+    public static void main(String[] args) {
+        Heroi heroi = new Heroi("Aragorn", 35, "guerreiro");
+        heroi.atacar();
+    }
+}
